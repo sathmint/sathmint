@@ -50,4 +50,3 @@ root@sathmint:~\$ _                                                ▀▀▀█�
                                                                               
 ```
 
-</table>
