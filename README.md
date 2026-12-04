@@ -49,5 +49,4 @@ root@sathmint:~$ fastfetch --logo debian
        `Y$$b.
           `"Y$b._
               `"""
-
 ```
