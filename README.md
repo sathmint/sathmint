@@ -31,18 +31,23 @@
 
 
 ```text
-root@sathmint:~\$ ./init_workspace.sh --stealth                      ▄▄▄███████████████▄▄▄
-[▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░] 92% // LOADING ENVIRONMENT...            ▄████░░░░░░░░░░░░░░░░░████▄
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━       ▄███ ░░░░░░░░▄▄▄▄▄░░░░░░░░ ███▄
-⚡ [ SYSTEM STATUS ] : ONLINE  ◈  PING: 12ms  ◈  UPTIME:     ███ ░░░░░░░░▄███████▄░░░░░░░░███
-> Role       :: Web Dev & Cryptography                        ███░░░░░░░░███████████░░░░░░░░███
-> Core       :: Clean Code & 3D Design                        ███░░░░░░░░███████████░░░░░░░░███
-> Encryption :: AES-256 / SHA-3 [VERIFIED ✔]                  ███░░░░░░░░░▀███████▀░░░░░░░░░███
-> Mode       :: Coding                                        ███░░░░░░░░░░░▀▀▀▀▀░░░░░░░░░░░███
-> Hash       :: 0x9F8A...7B2E [SECURE_TUNNEL]                 ███░░░░░░▄▄███████████▄▄░░░░░░███
-[🤖PROJECTS🤖]                                               ▀███░░░░▄███████████████▄░░░░███▀
-> ‼️SATH Linux distribution‼️                                 ▀███░░███████████████████░░███▀
-> https://github.io - five-digit code gen                      ▀█████████████████████████████▀
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━         ▀█████████████████████████▀
-root@sathmint:~\$ _                                                ▀▀▀█████████████████▀▀▀
+root@sathmint:~$ fastfetch --logo debian
+       _,met$$$$$gg.          sath@github
+    ,g$$$$$$$$$$$$$$$P.       -----------
+  ,g$$P"     """Y$$.".        OS: Sath Linux (Debian-based) x86_64
+ ,$$P'              `$$$.     Host: Ryzen 7 9800X3D | 32GB DDR5
+',$$P       ,ggs.     `$$b:   Kernel: Linux / C++20 / Qt
+`d$$'     ,$P"'   .    $$$    Shell: bash / zsh
+ $$P      d$'     ,    $$P    Role: Web Dev | UI/UX | Linux & C++ Dev
+ $$:      $$.   -    ,d$$'    Projects:
+ $$;      Y$b._   _,d$P'        -> Sath Linux (Custom ISO & Distro)
+ Y$$.    `.`"Y$$$$P"'           -> Sathgram (Custom C++ Telegram Client)
+ `$$b      "-.__              Location: Portland, OR
+  `Y$$                        Telegram: @icoustemein
+   `Y$$.
+     `$$b.                    ███ ███ ███ ███ ███ ███ ███ ███
+       `Y$$b.
+          `"Y$b._
+              `"""
+
 ```
