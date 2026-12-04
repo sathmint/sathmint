@@ -31,22 +31,21 @@
 
 
 ```text
-root@sathmint:~$ fastfetch --logo debian
-       _,met$$$$$gg.          sath@github
-    ,g$$$$$$$$$$$$$$$P.       -----------
-  ,g$$P"     """Y$$.".        OS: Sath Linux (Debian-based) x86_64
- ,$$P'              `$$$.     Host: Ryzen 7 9800X3D | 32GB DDR5
-',$$P       ,ggs.     `$$b:   Kernel: Linux / C++20 / Qt
-`d$$'     ,$P"'   .    $$$    Shell: bash / zsh
- $$P      d$'     ,    $$P    Role: Web Dev | UI/UX | Linux & C++ Dev
- $$:      $$.   -    ,d$$'    Projects:
- $$;      Y$b._   _,d$P'        -> Sath Linux (Custom ISO & Distro)
- Y$$.    `.`"Y$$$$P"'           -> Sathgram (Custom C++ Telegram Client)
- `$$b      "-.__              Location: Portland, OR
-  `Y$$                        Telegram: @icoustemein
-   `Y$$.
-     `$$b.                    ███ ███ ███ ███ ███ ███ ███ ███
-       `Y$$b.
-          `"Y$b._
-              `"""
+C:\Users\sathmint> fastfetch
+/////////////////  /////////////////   sath@github
+/////////////////  /////////////////   -----------
+/////////////////  /////////////////   OS: Windows 11 Pro x86_64
+/////////////////  /////////////////   Host: Ryzen 7 9800X3D | 32GB DDR5
+/////////////////  /////////////////   Shell: CMD / PowerShell / bash
+/////////////////  /////////////////   Role: Web Dev | UI/UX | Linux & C++ Dev
+/////////////////  /////////////////   Skills:
+                                         -> Systems: Linux Distro & ISO Building
+/////////////////  /////////////////     -> Desktop: C++20 / Qt / Win32 API
+/////////////////  /////////////////     -> Web & UI: Frontend, UI/UX & 3D Design
+/////////////////  /////////////////   Projects:
+/////////////////  /////////////////     -> Sath Linux (Custom Debian Distro)
+/////////////////  /////////////////     -> Sathgram (Custom C++ Telegram Client)
+/////////////////  /////////////////   Location: Portland, OR
+/////////////////  /////////////////   Telegram: @icoustemein
+                                       ███ ███ ███ ███ ███ ███ ███ ███
 ```
