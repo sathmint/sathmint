@@ -47,7 +47,7 @@
 /////////////////  /////////////////     -> Sath Linux (Custom Debian Distro)
 /////////////////  /////////////////     -> Sathgram (Custom C++ Telegram Client)
 /////////////////  /////////////////   Location: Portland, OR
-/////////////////  /////////////////   Telegram: @sathmint
+/////////////////  /////////////////   Telegram: @dqwze
                                        ███ ███ ███ ███ ███ ███ ███ ███
 ```
 
